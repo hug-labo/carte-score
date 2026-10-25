@@ -1,0 +1,18 @@
+# Render Blueprint : site statique Carte-Score (aucune compilation nécessaire).
+services:
+  - type: web
+    name: carte-score
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    headers:
+      - path: /data/*
+        name: Access-Control-Allow-Origin
+        value: "*"
+      - path: /data/*
+        name: Cache-Control
+        value: no-cache
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

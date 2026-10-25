@@ -1,0 +1,1481 @@
+{
+  "version": "2026-10-25",
+  "mise_a_jour": "2026-10-25",
+  "golfs": [
+    {
+      "id": "golf-pins-noirs",
+      "nom": "Golf des Pins Noirs",
+      "region": "Centre-Val de Loire",
+      "parcours": [
+        {
+          "id": "pins-noirs-18",
+          "nom": "Les Pins — 18 trous",
+          "trous": 18,
+          "departs": [
+            {
+              "id": "blanc",
+              "nom": "Blancs",
+              "sexe": "H",
+              "par_total": 72,
+              "course_rating": 73.4,
+              "slope_rating": 135,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 4,
+                  "stroke_index": 7,
+                  "distance_m": 365
+                },
+                {
+                  "numero": 2,
+                  "par": 4,
+                  "stroke_index": 3,
+                  "distance_m": 390
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 15,
+                  "distance_m": 170
+                },
+                {
+                  "numero": 4,
+                  "par": 5,
+                  "stroke_index": 11,
+                  "distance_m": 490
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 410
+                },
+                {
+                  "numero": 6,
+                  "par": 4,
+                  "stroke_index": 9,
+                  "distance_m": 340
+                },
+                {
+                  "numero": 7,
+                  "par": 3,
+                  "stroke_index": 17,
+                  "distance_m": 150
+                },
+                {
+                  "numero": 8,
+                  "par": 4,
+                  "stroke_index": 5,
+                  "distance_m": 380
+                },
+                {
+                  "numero": 9,
+                  "par": 5,
+                  "stroke_index": 13,
+                  "distance_m": 500
+                },
+                {
+                  "numero": 10,
+                  "par": 4,
+                  "stroke_index": 8,
+                  "distance_m": 370
+                },
+                {
+                  "numero": 11,
+                  "par": 3,
+                  "stroke_index": 16,
+                  "distance_m": 185
+                },
+                {
+                  "numero": 12,
+                  "par": 5,
+                  "stroke_index": 4,
+                  "distance_m": 515
+                },
+                {
+                  "numero": 13,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 425
+                },
+                {
+                  "numero": 14,
+                  "par": 4,
+                  "stroke_index": 12,
+                  "distance_m": 350
+                },
+                {
+                  "numero": 15,
+                  "par": 4,
+                  "stroke_index": 6,
+                  "distance_m": 395
+                },
+                {
+                  "numero": 16,
+                  "par": 3,
+                  "stroke_index": 18,
+                  "distance_m": 140
+                },
+                {
+                  "numero": 17,
+                  "par": 5,
+                  "stroke_index": 14,
+                  "distance_m": 480
+                },
+                {
+                  "numero": 18,
+                  "par": 4,
+                  "stroke_index": 10,
+                  "distance_m": 400
+                }
+              ]
+            },
+            {
+              "id": "jaune",
+              "nom": "Jaunes",
+              "sexe": "H",
+              "par_total": 72,
+              "course_rating": 71.2,
+              "slope_rating": 129,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 4,
+                  "stroke_index": 7,
+                  "distance_m": 335
+                },
+                {
+                  "numero": 2,
+                  "par": 4,
+                  "stroke_index": 3,
+                  "distance_m": 360
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 15,
+                  "distance_m": 155
+                },
+                {
+                  "numero": 4,
+                  "par": 5,
+                  "stroke_index": 11,
+                  "distance_m": 450
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 375
+                },
+                {
+                  "numero": 6,
+                  "par": 4,
+                  "stroke_index": 9,
+                  "distance_m": 315
+                },
+                {
+                  "numero": 7,
+                  "par": 3,
+                  "stroke_index": 17,
+                  "distance_m": 140
+                },
+                {
+                  "numero": 8,
+                  "par": 4,
+                  "stroke_index": 5,
+                  "distance_m": 350
+                },
+                {
+                  "numero": 9,
+                  "par": 5,
+                  "stroke_index": 13,
+                  "distance_m": 460
+                },
+                {
+                  "numero": 10,
+                  "par": 4,
+                  "stroke_index": 8,
+                  "distance_m": 340
+                },
+                {
+                  "numero": 11,
+                  "par": 3,
+                  "stroke_index": 16,
+                  "distance_m": 170
+                },
+                {
+                  "numero": 12,
+                  "par": 5,
+                  "stroke_index": 4,
+                  "distance_m": 475
+                },
+                {
+                  "numero": 13,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 390
+                },
+                {
+                  "numero": 14,
+                  "par": 4,
+                  "stroke_index": 12,
+                  "distance_m": 320
+                },
+                {
+                  "numero": 15,
+                  "par": 4,
+                  "stroke_index": 6,
+                  "distance_m": 365
+                },
+                {
+                  "numero": 16,
+                  "par": 3,
+                  "stroke_index": 18,
+                  "distance_m": 130
+                },
+                {
+                  "numero": 17,
+                  "par": 5,
+                  "stroke_index": 14,
+                  "distance_m": 440
+                },
+                {
+                  "numero": 18,
+                  "par": 4,
+                  "stroke_index": 10,
+                  "distance_m": 370
+                }
+              ]
+            },
+            {
+              "id": "bleu",
+              "nom": "Bleus",
+              "sexe": "F",
+              "par_total": 72,
+              "course_rating": 74.1,
+              "slope_rating": 132,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 4,
+                  "stroke_index": 7,
+                  "distance_m": 300
+                },
+                {
+                  "numero": 2,
+                  "par": 4,
+                  "stroke_index": 3,
+                  "distance_m": 320
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 15,
+                  "distance_m": 140
+                },
+                {
+                  "numero": 4,
+                  "par": 5,
+                  "stroke_index": 11,
+                  "distance_m": 400
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 335
+                },
+                {
+                  "numero": 6,
+                  "par": 4,
+                  "stroke_index": 9,
+                  "distance_m": 280
+                },
+                {
+                  "numero": 7,
+                  "par": 3,
+                  "stroke_index": 17,
+                  "distance_m": 125
+                },
+                {
+                  "numero": 8,
+                  "par": 4,
+                  "stroke_index": 5,
+                  "distance_m": 310
+                },
+                {
+                  "numero": 9,
+                  "par": 5,
+                  "stroke_index": 13,
+                  "distance_m": 410
+                },
+                {
+                  "numero": 10,
+                  "par": 4,
+                  "stroke_index": 8,
+                  "distance_m": 305
+                },
+                {
+                  "numero": 11,
+                  "par": 3,
+                  "stroke_index": 16,
+                  "distance_m": 150
+                },
+                {
+                  "numero": 12,
+                  "par": 5,
+                  "stroke_index": 4,
+                  "distance_m": 420
+                },
+                {
+                  "numero": 13,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 350
+                },
+                {
+                  "numero": 14,
+                  "par": 4,
+                  "stroke_index": 12,
+                  "distance_m": 285
+                },
+                {
+                  "numero": 15,
+                  "par": 4,
+                  "stroke_index": 6,
+                  "distance_m": 325
+                },
+                {
+                  "numero": 16,
+                  "par": 3,
+                  "stroke_index": 18,
+                  "distance_m": 115
+                },
+                {
+                  "numero": 17,
+                  "par": 5,
+                  "stroke_index": 14,
+                  "distance_m": 390
+                },
+                {
+                  "numero": 18,
+                  "par": 4,
+                  "stroke_index": 10,
+                  "distance_m": 330
+                }
+              ]
+            },
+            {
+              "id": "rouge",
+              "nom": "Rouges",
+              "sexe": "F",
+              "par_total": 72,
+              "course_rating": 72,
+              "slope_rating": 126,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 4,
+                  "stroke_index": 7,
+                  "distance_m": 275
+                },
+                {
+                  "numero": 2,
+                  "par": 4,
+                  "stroke_index": 3,
+                  "distance_m": 300
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 15,
+                  "distance_m": 130
+                },
+                {
+                  "numero": 4,
+                  "par": 5,
+                  "stroke_index": 11,
+                  "distance_m": 370
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 310
+                },
+                {
+                  "numero": 6,
+                  "par": 4,
+                  "stroke_index": 9,
+                  "distance_m": 260
+                },
+                {
+                  "numero": 7,
+                  "par": 3,
+                  "stroke_index": 17,
+                  "distance_m": 115
+                },
+                {
+                  "numero": 8,
+                  "par": 4,
+                  "stroke_index": 5,
+                  "distance_m": 285
+                },
+                {
+                  "numero": 9,
+                  "par": 5,
+                  "stroke_index": 13,
+                  "distance_m": 380
+                },
+                {
+                  "numero": 10,
+                  "par": 4,
+                  "stroke_index": 8,
+                  "distance_m": 285
+                },
+                {
+                  "numero": 11,
+                  "par": 3,
+                  "stroke_index": 16,
+                  "distance_m": 140
+                },
+                {
+                  "numero": 12,
+                  "par": 5,
+                  "stroke_index": 4,
+                  "distance_m": 390
+                },
+                {
+                  "numero": 13,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 325
+                },
+                {
+                  "numero": 14,
+                  "par": 4,
+                  "stroke_index": 12,
+                  "distance_m": 265
+                },
+                {
+                  "numero": 15,
+                  "par": 4,
+                  "stroke_index": 6,
+                  "distance_m": 300
+                },
+                {
+                  "numero": 16,
+                  "par": 3,
+                  "stroke_index": 18,
+                  "distance_m": 110
+                },
+                {
+                  "numero": 17,
+                  "par": 5,
+                  "stroke_index": 14,
+                  "distance_m": 365
+                },
+                {
+                  "numero": 18,
+                  "par": 4,
+                  "stroke_index": 10,
+                  "distance_m": 305
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pins-noirs-compact",
+          "nom": "Le Compact — 9 trous",
+          "trous": 9,
+          "departs": [
+            {
+              "id": "jaune",
+              "nom": "Jaunes",
+              "sexe": "H",
+              "par_total": 30,
+              "course_rating": 29.1,
+              "slope_rating": 98,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 3,
+                  "stroke_index": 5,
+                  "distance_m": 130
+                },
+                {
+                  "numero": 2,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 265
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 7,
+                  "distance_m": 140
+                },
+                {
+                  "numero": 4,
+                  "par": 3,
+                  "stroke_index": 3,
+                  "distance_m": 110
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 290
+                },
+                {
+                  "numero": 6,
+                  "par": 3,
+                  "stroke_index": 9,
+                  "distance_m": 95
+                },
+                {
+                  "numero": 7,
+                  "par": 3,
+                  "stroke_index": 6,
+                  "distance_m": 155
+                },
+                {
+                  "numero": 8,
+                  "par": 4,
+                  "stroke_index": 4,
+                  "distance_m": 250
+                },
+                {
+                  "numero": 9,
+                  "par": 3,
+                  "stroke_index": 8,
+                  "distance_m": 135
+                }
+              ]
+            },
+            {
+              "id": "rouge",
+              "nom": "Rouges",
+              "sexe": "F",
+              "par_total": 30,
+              "course_rating": 29.8,
+              "slope_rating": 101,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 3,
+                  "stroke_index": 5,
+                  "distance_m": 110
+                },
+                {
+                  "numero": 2,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 225
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 7,
+                  "distance_m": 120
+                },
+                {
+                  "numero": 4,
+                  "par": 3,
+                  "stroke_index": 3,
+                  "distance_m": 95
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 245
+                },
+                {
+                  "numero": 6,
+                  "par": 3,
+                  "stroke_index": 9,
+                  "distance_m": 80
+                },
+                {
+                  "numero": 7,
+                  "par": 3,
+                  "stroke_index": 6,
+                  "distance_m": 130
+                },
+                {
+                  "numero": 8,
+                  "par": 4,
+                  "stroke_index": 4,
+                  "distance_m": 210
+                },
+                {
+                  "numero": 9,
+                  "par": 3,
+                  "stroke_index": 8,
+                  "distance_m": 115
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "golf-val-iroise",
+      "nom": "Golf du Val d'Iroise",
+      "region": "Bretagne",
+      "parcours": [
+        {
+          "id": "val-iroise-ocean",
+          "nom": "L'Océan — 18 trous",
+          "trous": 18,
+          "departs": [
+            {
+              "id": "noir",
+              "nom": "Noirs",
+              "sexe": "H",
+              "par_total": 71,
+              "course_rating": 74,
+              "slope_rating": 138,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 4,
+                  "stroke_index": 5,
+                  "distance_m": 400
+                },
+                {
+                  "numero": 2,
+                  "par": 5,
+                  "stroke_index": 11,
+                  "distance_m": 510
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 17,
+                  "distance_m": 180
+                },
+                {
+                  "numero": 4,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 435
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 9,
+                  "distance_m": 385
+                },
+                {
+                  "numero": 6,
+                  "par": 4,
+                  "stroke_index": 3,
+                  "distance_m": 420
+                },
+                {
+                  "numero": 7,
+                  "par": 3,
+                  "stroke_index": 15,
+                  "distance_m": 165
+                },
+                {
+                  "numero": 8,
+                  "par": 4,
+                  "stroke_index": 7,
+                  "distance_m": 390
+                },
+                {
+                  "numero": 9,
+                  "par": 4,
+                  "stroke_index": 13,
+                  "distance_m": 360
+                },
+                {
+                  "numero": 10,
+                  "par": 5,
+                  "stroke_index": 12,
+                  "distance_m": 500
+                },
+                {
+                  "numero": 11,
+                  "par": 4,
+                  "stroke_index": 4,
+                  "distance_m": 375
+                },
+                {
+                  "numero": 12,
+                  "par": 3,
+                  "stroke_index": 18,
+                  "distance_m": 190
+                },
+                {
+                  "numero": 13,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 430
+                },
+                {
+                  "numero": 14,
+                  "par": 4,
+                  "stroke_index": 10,
+                  "distance_m": 400
+                },
+                {
+                  "numero": 15,
+                  "par": 5,
+                  "stroke_index": 8,
+                  "distance_m": 525
+                },
+                {
+                  "numero": 16,
+                  "par": 3,
+                  "stroke_index": 16,
+                  "distance_m": 160
+                },
+                {
+                  "numero": 17,
+                  "par": 4,
+                  "stroke_index": 6,
+                  "distance_m": 390
+                },
+                {
+                  "numero": 18,
+                  "par": 4,
+                  "stroke_index": 14,
+                  "distance_m": 410
+                }
+              ]
+            },
+            {
+              "id": "blanc",
+              "nom": "Blancs",
+              "sexe": "H",
+              "par_total": 71,
+              "course_rating": 72.3,
+              "slope_rating": 133,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 4,
+                  "stroke_index": 5,
+                  "distance_m": 380
+                },
+                {
+                  "numero": 2,
+                  "par": 5,
+                  "stroke_index": 11,
+                  "distance_m": 485
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 17,
+                  "distance_m": 170
+                },
+                {
+                  "numero": 4,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 415
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 9,
+                  "distance_m": 365
+                },
+                {
+                  "numero": 6,
+                  "par": 4,
+                  "stroke_index": 3,
+                  "distance_m": 395
+                },
+                {
+                  "numero": 7,
+                  "par": 3,
+                  "stroke_index": 15,
+                  "distance_m": 155
+                },
+                {
+                  "numero": 8,
+                  "par": 4,
+                  "stroke_index": 7,
+                  "distance_m": 370
+                },
+                {
+                  "numero": 9,
+                  "par": 4,
+                  "stroke_index": 13,
+                  "distance_m": 340
+                },
+                {
+                  "numero": 10,
+                  "par": 5,
+                  "stroke_index": 12,
+                  "distance_m": 475
+                },
+                {
+                  "numero": 11,
+                  "par": 4,
+                  "stroke_index": 4,
+                  "distance_m": 355
+                },
+                {
+                  "numero": 12,
+                  "par": 3,
+                  "stroke_index": 18,
+                  "distance_m": 180
+                },
+                {
+                  "numero": 13,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 405
+                },
+                {
+                  "numero": 14,
+                  "par": 4,
+                  "stroke_index": 10,
+                  "distance_m": 380
+                },
+                {
+                  "numero": 15,
+                  "par": 5,
+                  "stroke_index": 8,
+                  "distance_m": 500
+                },
+                {
+                  "numero": 16,
+                  "par": 3,
+                  "stroke_index": 16,
+                  "distance_m": 150
+                },
+                {
+                  "numero": 17,
+                  "par": 4,
+                  "stroke_index": 6,
+                  "distance_m": 370
+                },
+                {
+                  "numero": 18,
+                  "par": 4,
+                  "stroke_index": 14,
+                  "distance_m": 390
+                }
+              ]
+            },
+            {
+              "id": "jaune",
+              "nom": "Jaunes",
+              "sexe": "H",
+              "par_total": 71,
+              "course_rating": 70.6,
+              "slope_rating": 127,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 4,
+                  "stroke_index": 5,
+                  "distance_m": 360
+                },
+                {
+                  "numero": 2,
+                  "par": 5,
+                  "stroke_index": 11,
+                  "distance_m": 455
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 17,
+                  "distance_m": 160
+                },
+                {
+                  "numero": 4,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 390
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 9,
+                  "distance_m": 345
+                },
+                {
+                  "numero": 6,
+                  "par": 4,
+                  "stroke_index": 3,
+                  "distance_m": 370
+                },
+                {
+                  "numero": 7,
+                  "par": 3,
+                  "stroke_index": 15,
+                  "distance_m": 145
+                },
+                {
+                  "numero": 8,
+                  "par": 4,
+                  "stroke_index": 7,
+                  "distance_m": 350
+                },
+                {
+                  "numero": 9,
+                  "par": 4,
+                  "stroke_index": 13,
+                  "distance_m": 320
+                },
+                {
+                  "numero": 10,
+                  "par": 5,
+                  "stroke_index": 12,
+                  "distance_m": 445
+                },
+                {
+                  "numero": 11,
+                  "par": 4,
+                  "stroke_index": 4,
+                  "distance_m": 335
+                },
+                {
+                  "numero": 12,
+                  "par": 3,
+                  "stroke_index": 18,
+                  "distance_m": 170
+                },
+                {
+                  "numero": 13,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 380
+                },
+                {
+                  "numero": 14,
+                  "par": 4,
+                  "stroke_index": 10,
+                  "distance_m": 360
+                },
+                {
+                  "numero": 15,
+                  "par": 5,
+                  "stroke_index": 8,
+                  "distance_m": 465
+                },
+                {
+                  "numero": 16,
+                  "par": 3,
+                  "stroke_index": 16,
+                  "distance_m": 140
+                },
+                {
+                  "numero": 17,
+                  "par": 4,
+                  "stroke_index": 6,
+                  "distance_m": 345
+                },
+                {
+                  "numero": 18,
+                  "par": 4,
+                  "stroke_index": 14,
+                  "distance_m": 365
+                }
+              ]
+            },
+            {
+              "id": "rouge",
+              "nom": "Rouges",
+              "sexe": "F",
+              "par_total": 71,
+              "course_rating": 72.8,
+              "slope_rating": 129,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 4,
+                  "stroke_index": 5,
+                  "distance_m": 315
+                },
+                {
+                  "numero": 2,
+                  "par": 5,
+                  "stroke_index": 11,
+                  "distance_m": 400
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 17,
+                  "distance_m": 140
+                },
+                {
+                  "numero": 4,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 340
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 9,
+                  "distance_m": 300
+                },
+                {
+                  "numero": 6,
+                  "par": 4,
+                  "stroke_index": 3,
+                  "distance_m": 325
+                },
+                {
+                  "numero": 7,
+                  "par": 3,
+                  "stroke_index": 15,
+                  "distance_m": 130
+                },
+                {
+                  "numero": 8,
+                  "par": 4,
+                  "stroke_index": 7,
+                  "distance_m": 305
+                },
+                {
+                  "numero": 9,
+                  "par": 4,
+                  "stroke_index": 13,
+                  "distance_m": 280
+                },
+                {
+                  "numero": 10,
+                  "par": 5,
+                  "stroke_index": 12,
+                  "distance_m": 390
+                },
+                {
+                  "numero": 11,
+                  "par": 4,
+                  "stroke_index": 4,
+                  "distance_m": 295
+                },
+                {
+                  "numero": 12,
+                  "par": 3,
+                  "stroke_index": 18,
+                  "distance_m": 150
+                },
+                {
+                  "numero": 13,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 335
+                },
+                {
+                  "numero": 14,
+                  "par": 4,
+                  "stroke_index": 10,
+                  "distance_m": 315
+                },
+                {
+                  "numero": 15,
+                  "par": 5,
+                  "stroke_index": 8,
+                  "distance_m": 410
+                },
+                {
+                  "numero": 16,
+                  "par": 3,
+                  "stroke_index": 16,
+                  "distance_m": 125
+                },
+                {
+                  "numero": 17,
+                  "par": 4,
+                  "stroke_index": 6,
+                  "distance_m": 305
+                },
+                {
+                  "numero": 18,
+                  "par": 4,
+                  "stroke_index": 14,
+                  "distance_m": 320
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "golf-coteaux",
+      "nom": "Golf des Coteaux",
+      "region": "Occitanie",
+      "parcours": [
+        {
+          "id": "coteaux-18",
+          "nom": "Les Vignes — 18 trous",
+          "trous": 18,
+          "departs": [
+            {
+              "id": "blanc",
+              "nom": "Blancs",
+              "sexe": "H",
+              "par_total": 72,
+              "course_rating": 72.9,
+              "slope_rating": 131,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 5,
+                  "stroke_index": 9,
+                  "distance_m": 485
+                },
+                {
+                  "numero": 2,
+                  "par": 4,
+                  "stroke_index": 3,
+                  "distance_m": 380
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 13,
+                  "distance_m": 160
+                },
+                {
+                  "numero": 4,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 410
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 7,
+                  "distance_m": 365
+                },
+                {
+                  "numero": 6,
+                  "par": 3,
+                  "stroke_index": 17,
+                  "distance_m": 145
+                },
+                {
+                  "numero": 7,
+                  "par": 4,
+                  "stroke_index": 5,
+                  "distance_m": 400
+                },
+                {
+                  "numero": 8,
+                  "par": 5,
+                  "stroke_index": 11,
+                  "distance_m": 470
+                },
+                {
+                  "numero": 9,
+                  "par": 4,
+                  "stroke_index": 15,
+                  "distance_m": 355
+                },
+                {
+                  "numero": 10,
+                  "par": 4,
+                  "stroke_index": 4,
+                  "distance_m": 370
+                },
+                {
+                  "numero": 11,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 420
+                },
+                {
+                  "numero": 12,
+                  "par": 3,
+                  "stroke_index": 16,
+                  "distance_m": 175
+                },
+                {
+                  "numero": 13,
+                  "par": 5,
+                  "stroke_index": 10,
+                  "distance_m": 500
+                },
+                {
+                  "numero": 14,
+                  "par": 4,
+                  "stroke_index": 8,
+                  "distance_m": 390
+                },
+                {
+                  "numero": 15,
+                  "par": 3,
+                  "stroke_index": 18,
+                  "distance_m": 140
+                },
+                {
+                  "numero": 16,
+                  "par": 4,
+                  "stroke_index": 12,
+                  "distance_m": 360
+                },
+                {
+                  "numero": 17,
+                  "par": 4,
+                  "stroke_index": 6,
+                  "distance_m": 405
+                },
+                {
+                  "numero": 18,
+                  "par": 5,
+                  "stroke_index": 14,
+                  "distance_m": 490
+                }
+              ]
+            },
+            {
+              "id": "jaune",
+              "nom": "Jaunes",
+              "sexe": "H",
+              "par_total": 72,
+              "course_rating": 70.9,
+              "slope_rating": 125,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 5,
+                  "stroke_index": 9,
+                  "distance_m": 450
+                },
+                {
+                  "numero": 2,
+                  "par": 4,
+                  "stroke_index": 3,
+                  "distance_m": 355
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 13,
+                  "distance_m": 150
+                },
+                {
+                  "numero": 4,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 385
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 7,
+                  "distance_m": 340
+                },
+                {
+                  "numero": 6,
+                  "par": 3,
+                  "stroke_index": 17,
+                  "distance_m": 135
+                },
+                {
+                  "numero": 7,
+                  "par": 4,
+                  "stroke_index": 5,
+                  "distance_m": 370
+                },
+                {
+                  "numero": 8,
+                  "par": 5,
+                  "stroke_index": 11,
+                  "distance_m": 435
+                },
+                {
+                  "numero": 9,
+                  "par": 4,
+                  "stroke_index": 15,
+                  "distance_m": 330
+                },
+                {
+                  "numero": 10,
+                  "par": 4,
+                  "stroke_index": 4,
+                  "distance_m": 345
+                },
+                {
+                  "numero": 11,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 390
+                },
+                {
+                  "numero": 12,
+                  "par": 3,
+                  "stroke_index": 16,
+                  "distance_m": 165
+                },
+                {
+                  "numero": 13,
+                  "par": 5,
+                  "stroke_index": 10,
+                  "distance_m": 465
+                },
+                {
+                  "numero": 14,
+                  "par": 4,
+                  "stroke_index": 8,
+                  "distance_m": 365
+                },
+                {
+                  "numero": 15,
+                  "par": 3,
+                  "stroke_index": 18,
+                  "distance_m": 130
+                },
+                {
+                  "numero": 16,
+                  "par": 4,
+                  "stroke_index": 12,
+                  "distance_m": 335
+                },
+                {
+                  "numero": 17,
+                  "par": 4,
+                  "stroke_index": 6,
+                  "distance_m": 375
+                },
+                {
+                  "numero": 18,
+                  "par": 5,
+                  "stroke_index": 14,
+                  "distance_m": 455
+                }
+              ]
+            },
+            {
+              "id": "rouge",
+              "nom": "Rouges",
+              "sexe": "F",
+              "par_total": 72,
+              "course_rating": 72.4,
+              "slope_rating": 124,
+              "trous": [
+                {
+                  "numero": 1,
+                  "par": 5,
+                  "stroke_index": 9,
+                  "distance_m": 390
+                },
+                {
+                  "numero": 2,
+                  "par": 4,
+                  "stroke_index": 3,
+                  "distance_m": 305
+                },
+                {
+                  "numero": 3,
+                  "par": 3,
+                  "stroke_index": 13,
+                  "distance_m": 130
+                },
+                {
+                  "numero": 4,
+                  "par": 4,
+                  "stroke_index": 1,
+                  "distance_m": 330
+                },
+                {
+                  "numero": 5,
+                  "par": 4,
+                  "stroke_index": 7,
+                  "distance_m": 290
+                },
+                {
+                  "numero": 6,
+                  "par": 3,
+                  "stroke_index": 17,
+                  "distance_m": 115
+                },
+                {
+                  "numero": 7,
+                  "par": 4,
+                  "stroke_index": 5,
+                  "distance_m": 320
+                },
+                {
+                  "numero": 8,
+                  "par": 5,
+                  "stroke_index": 11,
+                  "distance_m": 375
+                },
+                {
+                  "numero": 9,
+                  "par": 4,
+                  "stroke_index": 15,
+                  "distance_m": 285
+                },
+                {
+                  "numero": 10,
+                  "par": 4,
+                  "stroke_index": 4,
+                  "distance_m": 300
+                },
+                {
+                  "numero": 11,
+                  "par": 4,
+                  "stroke_index": 2,
+                  "distance_m": 335
+                },
+                {
+                  "numero": 12,
+                  "par": 3,
+                  "stroke_index": 16,
+                  "distance_m": 140
+                },
+                {
+                  "numero": 13,
+                  "par": 5,
+                  "stroke_index": 10,
+                  "distance_m": 400
+                },
+                {
+                  "numero": 14,
+                  "par": 4,
+                  "stroke_index": 8,
+                  "distance_m": 310
+                },
+                {
+                  "numero": 15,
+                  "par": 3,
+                  "stroke_index": 18,
+                  "distance_m": 110
+                },
+                {
+                  "numero": 16,
+                  "par": 4,
+                  "stroke_index": 12,
+                  "distance_m": 290
+                },
+                {
+                  "numero": 17,
+                  "par": 4,
+                  "stroke_index": 6,
+                  "distance_m": 325
+                },
+                {
+                  "numero": 18,
+                  "par": 5,
+                  "stroke_index": 14,
+                  "distance_m": 390
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
